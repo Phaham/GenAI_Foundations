@@ -1,6 +1,4 @@
-# GenAI Upskill Program
-
-Practice-based learning log. The 4-week (20-day) program is compressed into 12 days.
+# GenAI Foundations
 
 ## Progress
 

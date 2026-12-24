@@ -4,8 +4,8 @@ Practice-based learning log. The 4-week (20-day) program is compressed into 12 d
 
 ## Progress
 
-| Day | Focus | Planned work
-|---|---|---|---|---|
+| Day | Focus | Planned work |
+|---|---|---|
 | 1 | Foundations | [Generative AI for Everyone](https://www.deeplearning.ai/courses/generative-ai-for-everyone), [Deep Dive into LLMs](https://www.youtube.com/watch?v=7xTGNNLPyMI)
 | 2 | Prompting | [AI Fluency](https://anthropic.com/learn), [Prompt Engineering Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial)
 | 3 | Week 1 output | 15-prompt library, 1-page LLM notes, practice questions
